@@ -1,4 +1,11 @@
 
+
+## models
+
+* https://raw.githubusercontent.com/spring-projects/spring-roo/master/devel-resources/schemas/spring-roo-2.0-view-generation-architecture.png
+
+
+## IDEA, install
 ```
 cd bin
 ./idea.sh
