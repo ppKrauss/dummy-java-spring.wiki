@@ -27,3 +27,12 @@ import org.springframework.roo.addon.jpa.identifier.RooIdentifier;
 public final class Test1PK {
 }
 ```
+
+Comparing with the original SQL code,
+
+```sql
+CREATE TABLE test1 (a integer DEFAULT 99 NOT NULL CHECK(a>1));
+CREATE TABLE test2 (id serial NOT NULL PRIMARY KEY, a integer NOT NULL, jpure JSON, jbin JSONb, t xml);
+```
+
+About *test1* there are no "DEFAULT 99", "NOT NULL" or "CHECK" constraints noticed at generated JAVA code.
