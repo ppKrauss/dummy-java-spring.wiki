@@ -1,8 +1,10 @@
 
 
-## models
+## UML diagrams of the Roo project
 
-* https://raw.githubusercontent.com/spring-projects/spring-roo/master/devel-resources/schemas/spring-roo-2.0-view-generation-architecture.png
+* spring-roo-2.0:
+
+  * [view-generation-architecture](https://raw.githubusercontent.com/spring-projects/spring-roo/master/devel-resources/schemas/spring-roo-2.0-view-generation-architecture.png)
 
 
 ## IDEA, install
